@@ -1,0 +1,199 @@
+{
+  "info": {
+    "_postman_id": "7022ed44-a4e8-41bf-a326-3b066030127e",
+    "name": "News API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "26715813"
+  },
+  "item": [
+    {
+      "name": "News",
+      "item": [
+        {
+          "name": "Create News",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Email",
+                "value": "bob@example.com",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Primer naslova\",\r\n  \"text\": \"Ovo je tekst vesti\"\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5052/api/news",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5052",
+              "path": [
+                "api",
+                "news"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get News by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Email",
+                "value": "bob@example.com",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5052/api/news/{id}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5052",
+              "path": [
+                "api",
+                "news",
+                "{id}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List all News",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Email",
+                "value": "bob@example.com",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5052/api/news",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5052",
+              "path": [
+                "api",
+                "news"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete News",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Email",
+                "value": "bob@example.com",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5052/api/news/{id}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5052",
+              "path": [
+                "api",
+                "news",
+                "{id}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update News",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Locks",
+      "item": [
+        {
+          "name": "Acquire Lock",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Email",
+                "value": "bob@example.com",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5052/api/news/{id}/lock",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5052",
+              "path": [
+                "api",
+                "news",
+                "{id}",
+                "lock"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Release Lock",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Email",
+                "value": "bob@example.com",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5052/api/news/{id}/lock",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5052",
+              "path": [
+                "api",
+                "news",
+                "{id}",
+                "lock"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
